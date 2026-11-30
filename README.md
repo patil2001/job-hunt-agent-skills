@@ -13,6 +13,9 @@ Every irreversible step (saving a profile edit, submitting an application, sendi
 | [`job-scraper-excel`](skills/job-scraper-excel/SKILL.md) | Pulls the latest postings (last 24h) from LinkedIn and Naukri into a dated Excel file. |
 | [`linkedin-indeed-job-autoapply`](skills/linkedin-indeed-job-autoapply/SKILL.md) | Finds last-24h jobs on LinkedIn and Indeed, filters by stack and seniority, scores match, fills Easy Apply and company-site forms up to submit, then asks for batch approval. |
 | [`naukri-job-autoapply`](skills/naukri-job-autoapply/SKILL.md) | Same pipeline for Naukri.com. |
+| [`naukri-daily-resume-refresh`](skills/naukri-daily-resume-refresh/SKILL.md) | Re-uploads your resume PDF to Naukri every morning to stay "active today" in Resdex, after checking it matches your live profile and current Naukri JD keywords. |
+| [`naukri-recruiter-inbox-triage`](skills/naukri-recruiter-inbox-triage/SKILL.md) | Scores Naukri recruiter messages and NVites against your target, drafts replies for good ones, flags scams; sends only what you approve. |
+| [`naukri-profile-performance-tracker`](skills/naukri-profile-performance-tracker/SKILL.md) | Logs daily search appearances and recruiter actions, and shows which profile edits actually moved them. |
 | [`recruiter-cold-email`](skills/recruiter-cold-email/SKILL.md) | Builds a recruiter contact pool, drafts personalized cold emails, previews a batch, sends via Gmail with daily caps and a 30-day cooldown. |
 
 ### Profile optimizers for every major job platform
