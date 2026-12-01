@@ -16,6 +16,16 @@ Every irreversible step (saving a profile edit, submitting an application, sendi
 | [`naukri-daily-resume-refresh`](skills/naukri-daily-resume-refresh/SKILL.md) | Re-uploads your resume PDF to Naukri every morning to stay "active today" in Resdex, after checking it matches your live profile and current Naukri JD keywords. |
 | [`naukri-recruiter-inbox-triage`](skills/naukri-recruiter-inbox-triage/SKILL.md) | Scores Naukri recruiter messages and NVites against your target, drafts replies for good ones, flags scams; sends only what you approve. |
 | [`naukri-profile-performance-tracker`](skills/naukri-profile-performance-tracker/SKILL.md) | Logs daily search appearances and recruiter actions, and shows which profile edits actually moved them. |
+| [`naukri-resdex-keyword-tester`](skills/naukri-resdex-keyword-tester/SKILL.md) | Measures recruiter keyword demand on Naukri and scores your headline/key-skill coverage for each keyword. |
+| [`naukri-job-alert-manager`](skills/naukri-job-alert-manager/SKILL.md) | Audits and prunes Naukri job alerts into 3-5 tight ones that only email fitting roles. |
+| [`naukri-application-tracker`](skills/naukri-application-tracker/SKILL.md) | Logs every Naukri application's status changes to the shared Excel log and lists follow-ups and stale applies. |
+| [`naukri-salary-benchmark`](skills/naukri-salary-benchmark/SKILL.md) | P25/median/P75 CTC from fresh Naukri postings for your role, experience and city; recommends an expected-CTC value. |
+| [`linkedin-easy-apply-screening-answers`](skills/linkedin-easy-apply-screening-answers/SKILL.md) | Reusable, truthful answer bank for Easy Apply screening questions so auto-apply stops stalling on salary/notice/years questions. |
+| [`linkedin-recruiter-connect-outreach`](skills/linkedin-recruiter-connect-outreach/SKILL.md) | Finds job posters and recruiters for open roles, drafts 300-char connection notes, sends approved ones within limits. |
+| [`linkedin-hiring-post-scraper`](skills/linkedin-hiring-post-scraper/SKILL.md) | Finds "we're hiring" feed posts for your role, scores them and saves them to Excel. |
+| [`linkedin-application-followup`](skills/linkedin-application-followup/SKILL.md) | Drafts one follow-up per 3-10 day old application to the job poster; sends only approved ones. |
+| [`linkedin-content-planner`](skills/linkedin-content-planner/SKILL.md) | 2-4 week LinkedIn post calendar with drafts mined from your real projects. |
+| [`linkedin-job-match-ranker`](skills/linkedin-job-match-ranker/SKILL.md) | Ranks LinkedIn search results by callback likelihood in the browser and exports a shortlist. |
 | [`recruiter-cold-email`](skills/recruiter-cold-email/SKILL.md) | Builds a recruiter contact pool, drafts personalized cold emails, previews a batch, sends via Gmail with daily caps and a 30-day cooldown. |
 
 ### Profile optimizers for every major job platform
